@@ -1,0 +1,15 @@
+[project]
+name = "ragbench"
+version = "0.1.0"
+description = "Offline lab for comparing RAG retrieval setups on a labelled question set"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+ragbench = "ragbench.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
