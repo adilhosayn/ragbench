@@ -1,0 +1,60 @@
+{"id": "q01", "question": "How do I book a parcel from my phone?", "gold_ids": ["a01"], "reference": "book a parcel in the Mehran Parcel app or on the website", "type": "factual"}
+{"id": "q02", "question": "How do I pay when I book at the counter?", "gold_ids": ["a02"], "reference": "paid in cash at the time of booking", "type": "factual"}
+{"id": "q03", "question": "What is the cut off time to book same day delivery?", "gold_ids": ["a05"], "reference": "book before 11 AM", "type": "factual"}
+{"id": "q04", "question": "How much extra is same day delivery?", "gold_ids": ["a05"], "reference": "Rs. 350 on top of the normal rate", "type": "factual"}
+{"id": "q05", "question": "How many extra days does a village address take?", "gold_ids": ["a06"], "reference": "1 to 2 extra working days", "type": "factual"}
+{"id": "q06", "question": "What does a tracking number look like?", "gold_ids": ["a07"], "reference": "starts with MPC followed by 10 digits", "type": "factual"}
+{"id": "q07", "question": "What does the status Returning mean?", "gold_ids": ["a08"], "reference": "on its way back to the sender", "type": "factual"}
+{"id": "q08", "question": "Which day is COD money paid to sellers?", "gold_ids": ["a09"], "reference": "every Thursday", "type": "factual"}
+{"id": "q09", "question": "What is the most cash a rider can collect on one parcel?", "gold_ids": ["a12"], "reference": "Rs. 100,000", "type": "factual"}
+{"id": "q10", "question": "How much does a 0.5 kg parcel cost inside the same city?", "gold_ids": ["a13"], "reference": "Rs. 180", "type": "factual"}
+{"id": "q11", "question": "How is volumetric weight calculated?", "gold_ids": ["a14"], "reference": "length times width times height in centimetres, divided by 5000", "type": "factual"}
+{"id": "q12", "question": "Can a rider refuse a badly packed parcel?", "gold_ids": ["a15"], "reference": "Riders can refuse parcels that are torn or badly sealed", "type": "factual"}
+{"id": "q13", "question": "What is the biggest bottle I can send?", "gold_ids": ["a16"], "reference": "1 litre", "type": "factual"}
+{"id": "q14", "question": "Can I send gold jewellery?", "gold_ids": ["a17"], "reference": "We do not carry cash, gold, jewellery", "type": "factual"}
+{"id": "q15", "question": "What do I need to put inside a parcel with medicine?", "gold_ids": ["a18"], "reference": "a copy of the prescription", "type": "factual"}
+{"id": "q16", "question": "How long do I have to report a lost parcel?", "gold_ids": ["a19"], "reference": "within 15 days of the booking date", "type": "factual"}
+{"id": "q17", "question": "What is the maximum payout for a lost parcel without insurance?", "gold_ids": ["a19"], "reference": "Rs. 25,000", "type": "factual"}
+{"id": "q18", "question": "How soon must I report damage after delivery?", "gold_ids": ["a22"], "reference": "within 48 hours of delivery", "type": "factual"}
+{"id": "q19", "question": "How many times will the rider try to deliver?", "gold_ids": ["a23"], "reference": "up to 3 times", "type": "factual"}
+{"id": "q20", "question": "How much does it cost to change the address in the same city?", "gold_ids": ["a24"], "reference": "Rs. 50", "type": "factual"}
+{"id": "q21", "question": "Is rescheduling a delivery free?", "gold_ids": ["a25"], "reference": "Rescheduling is free", "type": "factual"}
+{"id": "q22", "question": "What hours is WhatsApp support open?", "gold_ids": ["a26"], "reference": "every day from 9 AM to 9 PM", "type": "factual"}
+{"id": "q23", "question": "How long does a supervisor take to review a complaint ticket?", "gold_ids": ["a27"], "reference": "within 3 working days", "type": "factual"}
+{"id": "q24", "question": "How many parcels a month do I need for a business account?", "gold_ids": ["a28"], "reference": "at least 50 parcels a month", "type": "factual"}
+{"id": "q25", "question": "Is pickup free if I have many parcels?", "gold_ids": ["a29"], "reference": "free for 10 or more parcels from the same address", "type": "factual"}
+{"id": "q26", "question": "When are shipping charges refunded?", "gold_ids": ["a32"], "reference": "only if the delivery failed because of our mistake", "type": "factual"}
+{"id": "q27", "question": "How much does parcel insurance cost?", "gold_ids": ["a33"], "reference": "1.5 percent of its declared value", "type": "factual"}
+{"id": "q28", "question": "Do you deliver on Eid?", "gold_ids": ["a34"], "reference": "no pickups or deliveries on Eid days", "type": "factual"}
+{"id": "q29", "question": "What happens to parcels when roads flood?", "gold_ids": ["a35"], "reference": "hold parcels safely at the nearest branch", "type": "factual"}
+{"id": "q30", "question": "Can I collect a parcel with a photocopy of my CNIC?", "gold_ids": ["a36"], "reference": "A photocopy is not accepted", "type": "factual"}
+{"id": "q31", "question": "What is the heaviest parcel you take?", "gold_ids": ["a37"], "reference": "30 kg", "type": "factual"}
+{"id": "q32", "question": "How much is a document envelope within Sindh?", "gold_ids": ["a38"], "reference": "a flat Rs. 150", "type": "factual"}
+{"id": "q33", "question": "Can I send a parcel to Dubai?", "gold_ids": ["a39"], "reference": "We do not offer international shipping", "type": "factual"}
+{"id": "q34", "question": "How do I log in to the app?", "gold_ids": ["a40"], "reference": "one time code sent by SMS to your registered phone number", "type": "factual"}
+{"id": "q35", "question": "Can support change my phone number on WhatsApp?", "gold_ids": ["a40"], "reference": "Support cannot change it over WhatsApp", "type": "factual"}
+{"id": "q36", "question": "How much is a 1 kg parcel between cities, and how is the weight decided?", "gold_ids": ["a13", "a14"], "reference": "Rs. 310, charged on the higher of actual and volumetric weight", "type": "multi_doc"}
+{"id": "q37", "question": "How much does it cost to send a regular COD parcel of 0.5 kg between cities?", "gold_ids": ["a13", "a10"], "reference": "Rs. 250 plus Rs. 60 COD charge", "type": "multi_doc"}
+{"id": "q38", "question": "I sell perfume. How do I pack it and what COD charge applies?", "gold_ids": ["a16", "a11"], "reference": "sealed bottle, bubble wrap, marked fragile, Rs. 90 COD charge", "type": "multi_doc"}
+{"id": "q39", "question": "My parcel failed delivery three times. How long is it held, and what does my brother need to collect it for me?", "gold_ids": ["a23", "a36"], "reference": "held for 5 days; an authority letter signed by the receiver and a copy of the receiver's CNIC", "type": "multi_doc"}
+{"id": "q40", "question": "If my insured parcel is lost, how much do I get and how fast?", "gold_ids": ["a33", "a19"], "reference": "full declared value, settled within 10 working days", "type": "multi_doc"}
+{"id": "q41", "question": "Can I get same day delivery on a COD parcel in Karachi?", "gold_ids": ["a05", "a10"], "reference": "not available for cash on delivery parcels", "type": "multi_doc"}
+{"id": "q42", "question": "I want to collect my parcel at the Sukkur branch on Saturday. What do I bring and until when is it open?", "gold_ids": ["a36", "a20"], "reference": "original CNIC; Saturday from 9 AM to 2 PM", "type": "multi_doc"}
+{"id": "q43", "question": "I have 12 parcels and want them picked up today. What do I do?", "gold_ids": ["a29", "a01"], "reference": "book bulk pickup before 1 PM", "type": "multi_doc"}
+{"id": "q44", "question": "I sent a laptop without declaring it and it got lost. Can I claim?", "gold_ids": ["a18", "a19"], "reference": "Undeclared electronics are not covered by any claim", "type": "multi_doc"}
+{"id": "q45", "question": "My parcel was damaged and I want shipping refunded too. What do I need?", "gold_ids": ["a22", "a32"], "reference": "photos within 48 hours; refund only if our mistake", "type": "multi_doc"}
+{"id": "q46", "question": "Can I pay with a credit card at the counter?", "gold_ids": [], "reference": "", "type": "unanswerable"}
+{"id": "q47", "question": "Do riders carry card machines?", "gold_ids": [], "reference": "", "type": "unanswerable"}
+{"id": "q48", "question": "What is the fuel surcharge this month?", "gold_ids": [], "reference": "", "type": "unanswerable"}
+{"id": "q49", "question": "Is there a student discount?", "gold_ids": [], "reference": "", "type": "unanswerable"}
+{"id": "q50", "question": "Do you offer cold storage for frozen food?", "gold_ids": [], "reference": "", "type": "unanswerable"}
+{"id": "q51", "question": "Who is the CEO of Mehran Parcel?", "gold_ids": [], "reference": "", "type": "unanswerable"}
+{"id": "q52", "question": "Can I track a parcel using my CNIC number?", "gold_ids": [], "reference": "", "type": "unanswerable"}
+{"id": "q53", "question": "Do you have a branch in Quetta?", "gold_ids": [], "reference": "", "type": "unanswerable"}
+{"id": "q54", "question": "How long does a parcel from Sukkur to Hyderabad take?", "gold_ids": ["a04"], "reference": "3 working days", "type": "trap"}
+{"id": "q55", "question": "How long does a parcel from Sukkur to Karachi take?", "gold_ids": ["a03"], "reference": "2 working days", "type": "trap"}
+{"id": "q56", "question": "What is the COD charge for a fragile parcel?", "gold_ids": ["a11"], "reference": "Rs. 90 per parcel", "type": "trap"}
+{"id": "q57", "question": "Is the Larkana branch open on Saturday?", "gold_ids": ["a21"], "reference": "closed on Saturday and Sunday", "type": "trap"}
+{"id": "q58", "question": "What time does the Sukkur branch close on Saturday?", "gold_ids": ["a20"], "reference": "Saturday from 9 AM to 2 PM", "type": "trap"}
+{"id": "q59", "question": "How many days do I have to return a marketplace order?", "gold_ids": ["a31"], "reference": "within 14 days of delivery", "type": "trap"}
+{"id": "q60", "question": "As a seller, how long after delivery can I ask for a return?", "gold_ids": ["a30"], "reference": "within 7 days of delivery", "type": "trap"}

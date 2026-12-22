@@ -1,0 +1,4 @@
+{
+  "note": "Pairs of articles that differ in one fact. Trap questions target one side of a pair.",
+  "pairs": [["a03", "a04"], ["a10", "a11"], ["a20", "a21"], ["a30", "a31"]]
+}

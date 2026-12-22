@@ -1,0 +1,6 @@
+{"id": "t-q1", "question": "What are the COD charges?", "gold_ids": ["t1"], "reference": "Rs. 60 per parcel", "type": "factual"}
+{"id": "t-q2", "question": "When does the branch close?", "gold_ids": ["t2"], "reference": "closes at 7 PM", "type": "factual"}
+{"id": "t-q3", "question": "How long do I have to report a lost parcel?", "gold_ids": ["t3"], "reference": "within 15 days", "type": "factual"}
+{"id": "t-q4", "question": "What is the biggest bottle allowed?", "gold_ids": ["t4"], "reference": "1 litre", "type": "factual"}
+{"id": "t-q5", "question": "What does a tracking number start with?", "gold_ids": ["t5"], "reference": "starts with MPC", "type": "factual"}
+{"id": "t-q6", "question": "Do you sell gift cards?", "gold_ids": [], "reference": "", "type": "unanswerable"}
