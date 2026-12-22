@@ -1,0 +1,1455 @@
+{
+  "config": {
+    "chunker": "paragraph",
+    "retriever": "hybrid",
+    "k": 5,
+    "threshold": 0.5,
+    "chunks": 79,
+    "docs": 40
+  },
+  "data": {
+    "corpus": "ac76549df1b2",
+    "questions": "0ce493b7f993"
+  },
+  "created": "2026-12-22T15:32:47Z",
+  "summary": {
+    "questions": 60,
+    "recall_at_5": 0.9519,
+    "mrr": 0.9103,
+    "answer_f1": 0.3297,
+    "false_refusals": 9,
+    "refusal_accuracy": 0.625,
+    "recall_by_type": {
+      "factual": 0.9429,
+      "multi_doc": 0.95,
+      "trap": 1.0
+    },
+    "tags": {
+      "retrieval_miss": 2,
+      "ranked_low": 0,
+      "distractor_won": 1,
+      "split_answer": 0,
+      "false_refusal": 9,
+      "answered_unanswerable": 3,
+      "wrong_citation": 3,
+      "weak_answer": 15
+    }
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "type": "factual",
+      "question": "How do I book a parcel from my phone?",
+      "gold_ids": [
+        "a01"
+      ],
+      "top_docs": [
+        "a01",
+        "a02",
+        "a40",
+        "a03",
+        "a33"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Enter the receiver's name, address and phone number, the weight, and whether the parcel is cash on delivery.",
+      "cited": "a01",
+      "refused": false,
+      "coverage": 1.0,
+      "f1": 0.16,
+      "tags": [
+        "weak_answer"
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "factual",
+      "question": "How do I pay when I book at the counter?",
+      "gold_ids": [
+        "a02"
+      ],
+      "top_docs": [
+        "a02",
+        "a12",
+        "a19",
+        "a28",
+        "a03"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Counter staff weigh the parcel, print the label and give you a receipt with the tracking number.",
+      "cited": "a02",
+      "refused": false,
+      "coverage": 0.667,
+      "f1": 0.0,
+      "tags": [
+        "weak_answer"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "factual",
+      "question": "What is the cut off time to book same day delivery?",
+      "gold_ids": [
+        "a05"
+      ],
+      "top_docs": [
+        "a05",
+        "a03",
+        "a29",
+        "a04",
+        "a02"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Book before 11 AM and the parcel is delivered the same evening.",
+      "cited": "a05",
+      "refused": false,
+      "coverage": 0.571,
+      "f1": 0.571,
+      "tags": []
+    },
+    {
+      "id": "q04",
+      "type": "factual",
+      "question": "How much extra is same day delivery?",
+      "gold_ids": [
+        "a05"
+      ],
+      "top_docs": [
+        "a05",
+        "a06",
+        "a25",
+        "a29",
+        "a13"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Same day delivery is available within Karachi only.",
+      "cited": "a05",
+      "refused": false,
+      "coverage": 0.75,
+      "f1": 0.0,
+      "tags": [
+        "weak_answer"
+      ]
+    },
+    {
+      "id": "q05",
+      "type": "factual",
+      "question": "How many extra days does a village address take?",
+      "gold_ids": [
+        "a06"
+      ],
+      "top_docs": [
+        "a06",
+        "a22",
+        "a24",
+        "a13",
+        "a29"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Rural addresses usually take 1 to 2 extra working days compared with the nearest city.",
+      "cited": "a06",
+      "refused": false,
+      "coverage": 0.8,
+      "f1": 0.6,
+      "tags": []
+    },
+    {
+      "id": "q06",
+      "type": "factual",
+      "question": "What does a tracking number look like?",
+      "gold_ids": [
+        "a07"
+      ],
+      "top_docs": [
+        "a01",
+        "a07",
+        "a22",
+        "a26",
+        "a02"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 0.5,
+      "answer": "After booking you get a tracking number.",
+      "cited": "a01",
+      "refused": false,
+      "coverage": 0.5,
+      "f1": 0.0,
+      "tags": [
+        "wrong_citation"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "factual",
+      "question": "What does the status Returning mean?",
+      "gold_ids": [
+        "a08"
+      ],
+      "top_docs": [
+        "a08",
+        "a30",
+        "a23",
+        "a31",
+        "a17"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Returning means it is on its way back to the sender.",
+      "cited": "a08",
+      "refused": false,
+      "coverage": 0.667,
+      "f1": 0.75,
+      "tags": []
+    },
+    {
+      "id": "q08",
+      "type": "factual",
+      "question": "Which day is COD money paid to sellers?",
+      "gold_ids": [
+        "a09"
+      ],
+      "top_docs": [
+        "a09",
+        "a11",
+        "a10",
+        "a30",
+        "a02"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "I don't have that in the help centre.",
+      "cited": null,
+      "refused": true,
+      "coverage": 0.4,
+      "f1": 0.0,
+      "tags": [
+        "false_refusal"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "factual",
+      "question": "What is the most cash a rider can collect on one parcel?",
+      "gold_ids": [
+        "a12"
+      ],
+      "top_docs": [
+        "a12",
+        "a09",
+        "a06",
+        "a36",
+        "a28"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "The highest amount we can collect on one cash on delivery parcel is Rs.",
+      "cited": "a12",
+      "refused": false,
+      "coverage": 0.8,
+      "f1": 0.133,
+      "tags": [
+        "weak_answer"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "factual",
+      "question": "How much does a 0.5 kg parcel cost inside the same city?",
+      "gold_ids": [
+        "a13"
+      ],
+      "top_docs": [
+        "a13",
+        "a24",
+        "a05",
+        "a38",
+        "a18"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "A parcel up to 0.5 kg costs Rs.",
+      "cited": "a13",
+      "refused": false,
+      "coverage": 0.571,
+      "f1": 0.2,
+      "tags": [
+        "weak_answer"
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "factual",
+      "question": "How is volumetric weight calculated?",
+      "gold_ids": [
+        "a14"
+      ],
+      "top_docs": [
+        "a14",
+        "a13",
+        "a37",
+        "a01"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "We charge whichever is higher, the actual weight or the volumetric weight.",
+      "cited": "a14",
+      "refused": false,
+      "coverage": 0.667,
+      "f1": 0.0,
+      "tags": [
+        "weak_answer"
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "factual",
+      "question": "Can a rider refuse a badly packed parcel?",
+      "gold_ids": [
+        "a15"
+      ],
+      "top_docs": [
+        "a15",
+        "a02",
+        "a07",
+        "a01",
+        "a06"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Riders can refuse parcels that are torn or badly sealed.",
+      "cited": "a15",
+      "refused": false,
+      "coverage": 1.0,
+      "f1": 1.0,
+      "tags": []
+    },
+    {
+      "id": "q13",
+      "type": "factual",
+      "question": "What is the biggest bottle I can send?",
+      "gold_ids": [
+        "a16"
+      ],
+      "top_docs": [
+        "a28",
+        "a22",
+        "a16"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 0.3333333333333333,
+      "answer": "I don't have that in the help centre.",
+      "cited": null,
+      "refused": true,
+      "coverage": 0.333,
+      "f1": 0.0,
+      "tags": [
+        "false_refusal"
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "factual",
+      "question": "Can I send gold jewellery?",
+      "gold_ids": [
+        "a17"
+      ],
+      "top_docs": [
+        "a17",
+        "a22",
+        "a28"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "We do not carry cash, gold, jewellery, weapons or ammunition, live animals, or flammable items such as petrol and gas cylinders.",
+      "cited": "a17",
+      "refused": false,
+      "coverage": 0.667,
+      "f1": 0.5,
+      "tags": []
+    },
+    {
+      "id": "q15",
+      "type": "factual",
+      "question": "What do I need to put inside a parcel with medicine?",
+      "gold_ids": [
+        "a18"
+      ],
+      "top_docs": [
+        "a18",
+        "a16",
+        "a37",
+        "a01",
+        "a07"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Medicines need a copy of the prescription inside the parcel.",
+      "cited": "a18",
+      "refused": false,
+      "coverage": 0.6,
+      "f1": 0.6,
+      "tags": []
+    },
+    {
+      "id": "q16",
+      "type": "factual",
+      "question": "How long do I have to report a lost parcel?",
+      "gold_ids": [
+        "a19"
+      ],
+      "top_docs": [
+        "a19",
+        "a24",
+        "a33",
+        "a32",
+        "a01"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "If a parcel is lost, report it within 15 days of the booking date.",
+      "cited": "a19",
+      "refused": false,
+      "coverage": 0.75,
+      "f1": 0.667,
+      "tags": []
+    },
+    {
+      "id": "q17",
+      "type": "factual",
+      "question": "What is the maximum payout for a lost parcel without insurance?",
+      "gold_ids": [
+        "a19"
+      ],
+      "top_docs": [
+        "a33",
+        "a19",
+        "a32",
+        "a01",
+        "a07"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 0.5,
+      "answer": "Insured parcels are covered up to their full declared value if lost or damaged, instead of the usual Rs.",
+      "cited": "a33",
+      "refused": false,
+      "coverage": 0.5,
+      "f1": 0.1,
+      "tags": [
+        "wrong_citation"
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "factual",
+      "question": "How soon must I report damage after delivery?",
+      "gold_ids": [
+        "a22"
+      ],
+      "top_docs": [
+        "a19",
+        "a24",
+        "a25",
+        "a09",
+        "a05"
+      ],
+      "recall_at_5": 0.0,
+      "mrr": 0.0,
+      "answer": "I don't have that in the help centre.",
+      "cited": null,
+      "refused": true,
+      "coverage": 0.25,
+      "f1": 0.0,
+      "tags": [
+        "retrieval_miss",
+        "false_refusal"
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "factual",
+      "question": "How many times will the rider try to deliver?",
+      "gold_ids": [
+        "a23"
+      ],
+      "top_docs": [
+        "a23",
+        "a08",
+        "a14",
+        "a34",
+        "a09"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "The rider tries to deliver up to 3 times on different days.",
+      "cited": "a23",
+      "refused": false,
+      "coverage": 0.75,
+      "f1": 0.533,
+      "tags": []
+    },
+    {
+      "id": "q20",
+      "type": "factual",
+      "question": "How much does it cost to change the address in the same city?",
+      "gold_ids": [
+        "a24"
+      ],
+      "top_docs": [
+        "a24",
+        "a13",
+        "a05",
+        "a29",
+        "a40"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Address changes within the same city cost Rs.",
+      "cited": "a24",
+      "refused": false,
+      "coverage": 0.8,
+      "f1": 0.222,
+      "tags": [
+        "weak_answer"
+      ]
+    },
+    {
+      "id": "q21",
+      "type": "factual",
+      "question": "Is rescheduling a delivery free?",
+      "gold_ids": [
+        "a25"
+      ],
+      "top_docs": [
+        "a25",
+        "a29",
+        "a38",
+        "a31",
+        "a24"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Rescheduling is free and does not count as a failed attempt.",
+      "cited": "a25",
+      "refused": false,
+      "coverage": 1.0,
+      "f1": 0.462,
+      "tags": []
+    },
+    {
+      "id": "q22",
+      "type": "factual",
+      "question": "What hours is WhatsApp support open?",
+      "gold_ids": [
+        "a26"
+      ],
+      "top_docs": [
+        "a26",
+        "a40",
+        "a21",
+        "a20",
+        "a22"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Our WhatsApp support line is open every day from 9 AM to 9 PM.",
+      "cited": "a26",
+      "refused": false,
+      "coverage": 0.75,
+      "f1": 0.727,
+      "tags": []
+    },
+    {
+      "id": "q23",
+      "type": "factual",
+      "question": "How long does a supervisor take to review a complaint ticket?",
+      "gold_ids": [
+        "a27"
+      ],
+      "top_docs": [
+        "a27",
+        "a24",
+        "a22",
+        "a06"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "A supervisor reviews tickets within 3 working days and contacts you with a decision.",
+      "cited": "a27",
+      "refused": false,
+      "coverage": 0.667,
+      "f1": 0.5,
+      "tags": []
+    },
+    {
+      "id": "q24",
+      "type": "factual",
+      "question": "How many parcels a month do I need for a business account?",
+      "gold_ids": [
+        "a28"
+      ],
+      "top_docs": [
+        "a28",
+        "a18",
+        "a37",
+        "a09",
+        "a01"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Sellers who send at least 50 parcels a month can open a business account.",
+      "cited": "a28",
+      "refused": false,
+      "coverage": 0.8,
+      "f1": 0.588,
+      "tags": []
+    },
+    {
+      "id": "q25",
+      "type": "factual",
+      "question": "Is pickup free if I have many parcels?",
+      "gold_ids": [
+        "a29"
+      ],
+      "top_docs": [
+        "a29",
+        "a25",
+        "a38",
+        "a30",
+        "a31"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Pickup is free for 10 or more parcels from the same address.",
+      "cited": "a29",
+      "refused": false,
+      "coverage": 1.0,
+      "f1": 0.9,
+      "tags": []
+    },
+    {
+      "id": "q26",
+      "type": "factual",
+      "question": "When are shipping charges refunded?",
+      "gold_ids": [
+        "a32"
+      ],
+      "top_docs": [
+        "a32",
+        "a17",
+        "a23",
+        "a10",
+        "a30"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Shipping charges are refunded only if the delivery failed because of our mistake, such as a wrong scan or a lost parcel.",
+      "cited": "a32",
+      "refused": false,
+      "coverage": 1.0,
+      "f1": 0.593,
+      "tags": []
+    },
+    {
+      "id": "q27",
+      "type": "factual",
+      "question": "How much does parcel insurance cost?",
+      "gold_ids": [
+        "a33"
+      ],
+      "top_docs": [
+        "a33",
+        "a05",
+        "a13",
+        "a24",
+        "a01"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "You can insure a parcel at booking for 1.5 percent of its declared value.",
+      "cited": "a33",
+      "refused": false,
+      "coverage": 0.667,
+      "f1": 0.667,
+      "tags": []
+    },
+    {
+      "id": "q28",
+      "type": "factual",
+      "question": "Do you deliver on Eid?",
+      "gold_ids": [
+        "a34"
+      ],
+      "top_docs": [
+        "a34",
+        "a39",
+        "a05",
+        "a08",
+        "a09"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "There are no pickups or deliveries on Eid days.",
+      "cited": "a34",
+      "refused": false,
+      "coverage": 0.5,
+      "f1": 0.875,
+      "tags": []
+    },
+    {
+      "id": "q29",
+      "type": "factual",
+      "question": "What happens to parcels when roads flood?",
+      "gold_ids": [
+        "a35"
+      ],
+      "top_docs": [
+        "a35",
+        "a01",
+        "a07",
+        "a10",
+        "a33"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "When roads are closed we hold parcels safely at the nearest branch and update tracking with a delay note.",
+      "cited": "a35",
+      "refused": false,
+      "coverage": 0.5,
+      "f1": 0.522,
+      "tags": []
+    },
+    {
+      "id": "q30",
+      "type": "factual",
+      "question": "Can I collect a parcel with a photocopy of my CNIC?",
+      "gold_ids": [
+        "a36"
+      ],
+      "top_docs": [
+        "a36",
+        "a40",
+        "a12",
+        "a06",
+        "a09"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "To collect a parcel from a branch, the receiver must show their original CNIC.",
+      "cited": "a36",
+      "refused": false,
+      "coverage": 0.75,
+      "f1": 0.0,
+      "tags": [
+        "weak_answer"
+      ]
+    },
+    {
+      "id": "q31",
+      "type": "factual",
+      "question": "What is the heaviest parcel you take?",
+      "gold_ids": [
+        "a37"
+      ],
+      "top_docs": [
+        "a37",
+        "a22",
+        "a06",
+        "a01",
+        "a07"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "The heaviest parcel we accept is 30 kg.",
+      "cited": "a37",
+      "refused": false,
+      "coverage": 0.667,
+      "f1": 0.444,
+      "tags": []
+    },
+    {
+      "id": "q32",
+      "type": "factual",
+      "question": "How much is a document envelope within Sindh?",
+      "gold_ids": [
+        "a38"
+      ],
+      "top_docs": [
+        "a38",
+        "a06",
+        "a27",
+        "a30",
+        "a39"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Documents up to 0.5 kg can be sent in a document envelope for a flat Rs.",
+      "cited": "a38",
+      "refused": false,
+      "coverage": 0.5,
+      "f1": 0.222,
+      "tags": [
+        "weak_answer"
+      ]
+    },
+    {
+      "id": "q33",
+      "type": "factual",
+      "question": "Can I send a parcel to Dubai?",
+      "gold_ids": [
+        "a39"
+      ],
+      "top_docs": [
+        "a22",
+        "a28",
+        "a01",
+        "a07",
+        "a10"
+      ],
+      "recall_at_5": 0.0,
+      "mrr": 0.0,
+      "answer": "Send the photos with your tracking number within 48 hours of delivery.",
+      "cited": "a22",
+      "refused": false,
+      "coverage": 0.667,
+      "f1": 0.0,
+      "tags": [
+        "retrieval_miss",
+        "wrong_citation"
+      ]
+    },
+    {
+      "id": "q34",
+      "type": "factual",
+      "question": "How do I log in to the app?",
+      "gold_ids": [
+        "a40"
+      ],
+      "top_docs": [
+        "a40",
+        "a01",
+        "a07",
+        "a26"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "You log in to the app with a one time code sent by SMS to your registered phone number.",
+      "cited": "a40",
+      "refused": false,
+      "coverage": 1.0,
+      "f1": 0.786,
+      "tags": []
+    },
+    {
+      "id": "q35",
+      "type": "factual",
+      "question": "Can support change my phone number on WhatsApp?",
+      "gold_ids": [
+        "a40"
+      ],
+      "top_docs": [
+        "a40",
+        "a26",
+        "a01",
+        "a27",
+        "a02"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "If you change your phone number, visit a branch with your CNIC to update it.",
+      "cited": "a40",
+      "refused": false,
+      "coverage": 0.6,
+      "f1": 0.2,
+      "tags": [
+        "weak_answer"
+      ]
+    },
+    {
+      "id": "q36",
+      "type": "multi_doc",
+      "question": "How much is a 1 kg parcel between cities, and how is the weight decided?",
+      "gold_ids": [
+        "a13",
+        "a14"
+      ],
+      "top_docs": [
+        "a13",
+        "a08",
+        "a37",
+        "a14",
+        "a31"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "I don't have that in the help centre.",
+      "cited": null,
+      "refused": true,
+      "coverage": 0.429,
+      "f1": 0.0,
+      "tags": [
+        "false_refusal"
+      ]
+    },
+    {
+      "id": "q37",
+      "type": "multi_doc",
+      "question": "How much does it cost to send a regular COD parcel of 0.5 kg between cities?",
+      "gold_ids": [
+        "a13",
+        "a10"
+      ],
+      "top_docs": [
+        "a13",
+        "a10",
+        "a08",
+        "a11",
+        "a38"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "I don't have that in the help centre.",
+      "cited": null,
+      "refused": true,
+      "coverage": 0.444,
+      "f1": 0.0,
+      "tags": [
+        "false_refusal"
+      ]
+    },
+    {
+      "id": "q38",
+      "type": "multi_doc",
+      "question": "I sell perfume. How do I pack it and what COD charge applies?",
+      "gold_ids": [
+        "a16",
+        "a11"
+      ],
+      "top_docs": [
+        "a10",
+        "a11",
+        "a16",
+        "a14",
+        "a17"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 0.5,
+      "answer": "I don't have that in the help centre.",
+      "cited": null,
+      "refused": true,
+      "coverage": 0.333,
+      "f1": 0.0,
+      "tags": [
+        "distractor_won",
+        "false_refusal"
+      ]
+    },
+    {
+      "id": "q39",
+      "type": "multi_doc",
+      "question": "My parcel failed delivery three times. How long is it held, and what does my brother need to collect it for me?",
+      "gold_ids": [
+        "a23",
+        "a36"
+      ],
+      "top_docs": [
+        "a23",
+        "a06",
+        "a24",
+        "a18",
+        "a25"
+      ],
+      "recall_at_5": 0.5,
+      "mrr": 1.0,
+      "answer": "I don't have that in the help centre.",
+      "cited": null,
+      "refused": true,
+      "coverage": 0.4,
+      "f1": 0.0,
+      "tags": [
+        "false_refusal"
+      ]
+    },
+    {
+      "id": "q40",
+      "type": "multi_doc",
+      "question": "If my insured parcel is lost, how much do I get and how fast?",
+      "gold_ids": [
+        "a33",
+        "a19"
+      ],
+      "top_docs": [
+        "a33",
+        "a19",
+        "a32",
+        "a01",
+        "a07"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Insured parcels are covered up to their full declared value if lost or damaged, instead of the usual Rs.",
+      "cited": "a33",
+      "refused": false,
+      "coverage": 0.75,
+      "f1": 0.231,
+      "tags": [
+        "weak_answer"
+      ]
+    },
+    {
+      "id": "q41",
+      "type": "multi_doc",
+      "question": "Can I get same day delivery on a COD parcel in Karachi?",
+      "gold_ids": [
+        "a05",
+        "a10"
+      ],
+      "top_docs": [
+        "a05",
+        "a10",
+        "a11",
+        "a03",
+        "a25"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Book before 11 AM and the parcel is delivered the same evening.",
+      "cited": "a05",
+      "refused": false,
+      "coverage": 0.833,
+      "f1": 0.0,
+      "tags": [
+        "weak_answer"
+      ]
+    },
+    {
+      "id": "q42",
+      "type": "multi_doc",
+      "question": "I want to collect my parcel at the Sukkur branch on Saturday. What do I bring and until when is it open?",
+      "gold_ids": [
+        "a36",
+        "a20"
+      ],
+      "top_docs": [
+        "a20",
+        "a21",
+        "a36",
+        "a02",
+        "a03"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "I don't have that in the help centre.",
+      "cited": null,
+      "refused": true,
+      "coverage": 0.444,
+      "f1": 0.0,
+      "tags": [
+        "false_refusal"
+      ]
+    },
+    {
+      "id": "q43",
+      "type": "multi_doc",
+      "question": "I have 12 parcels and want them picked up today. What do I do?",
+      "gold_ids": [
+        "a29",
+        "a01"
+      ],
+      "top_docs": [
+        "a08",
+        "a01",
+        "a29",
+        "a07",
+        "a10"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 0.5,
+      "answer": "I don't have that in the help centre.",
+      "cited": null,
+      "refused": true,
+      "coverage": 0.4,
+      "f1": 0.0,
+      "tags": [
+        "false_refusal"
+      ]
+    },
+    {
+      "id": "q44",
+      "type": "multi_doc",
+      "question": "I sent a laptop without declaring it and it got lost. Can I claim?",
+      "gold_ids": [
+        "a18",
+        "a19"
+      ],
+      "top_docs": [
+        "a19",
+        "a22",
+        "a18",
+        "a33",
+        "a40"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "We pay the declared value up to Rs.",
+      "cited": "a19",
+      "refused": false,
+      "coverage": 0.5,
+      "f1": 0.0,
+      "tags": [
+        "weak_answer"
+      ]
+    },
+    {
+      "id": "q45",
+      "type": "multi_doc",
+      "question": "My parcel was damaged and I want shipping refunded too. What do I need?",
+      "gold_ids": [
+        "a22",
+        "a32"
+      ],
+      "top_docs": [
+        "a32",
+        "a17",
+        "a22",
+        "a18",
+        "a37"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Shipping charges are refunded only if the delivery failed because of our mistake, such as a wrong scan or a lost parcel.",
+      "cited": "a32",
+      "refused": false,
+      "coverage": 0.5,
+      "f1": 0.286,
+      "tags": [
+        "weak_answer"
+      ]
+    },
+    {
+      "id": "q46",
+      "type": "unanswerable",
+      "question": "Can I pay with a credit card at the counter?",
+      "gold_ids": [],
+      "top_docs": [
+        "a02",
+        "a12",
+        "a19",
+        "a28"
+      ],
+      "recall_at_5": null,
+      "mrr": null,
+      "answer": "I don't have that in the help centre.",
+      "cited": null,
+      "refused": true,
+      "coverage": 0.25,
+      "f1": null,
+      "tags": []
+    },
+    {
+      "id": "q47",
+      "type": "unanswerable",
+      "question": "Do riders carry card machines?",
+      "gold_ids": [],
+      "top_docs": [
+        "a17",
+        "a09",
+        "a07",
+        "a15",
+        "a06"
+      ],
+      "recall_at_5": null,
+      "mrr": null,
+      "answer": "I don't have that in the help centre.",
+      "cited": null,
+      "refused": true,
+      "coverage": 0.25,
+      "f1": null,
+      "tags": []
+    },
+    {
+      "id": "q48",
+      "type": "unanswerable",
+      "question": "What is the fuel surcharge this month?",
+      "gold_ids": [],
+      "top_docs": [
+        "a28"
+      ],
+      "recall_at_5": null,
+      "mrr": null,
+      "answer": "I don't have that in the help centre.",
+      "cited": null,
+      "refused": true,
+      "coverage": 0.333,
+      "f1": null,
+      "tags": []
+    },
+    {
+      "id": "q49",
+      "type": "unanswerable",
+      "question": "Is there a student discount?",
+      "gold_ids": [],
+      "top_docs": [],
+      "recall_at_5": null,
+      "mrr": null,
+      "answer": "I don't have that in the help centre.",
+      "cited": null,
+      "refused": true,
+      "coverage": 0.0,
+      "f1": null,
+      "tags": []
+    },
+    {
+      "id": "q50",
+      "type": "unanswerable",
+      "question": "Do you offer cold storage for frozen food?",
+      "gold_ids": [],
+      "top_docs": [
+        "a39"
+      ],
+      "recall_at_5": null,
+      "mrr": null,
+      "answer": "I don't have that in the help centre.",
+      "cited": null,
+      "refused": true,
+      "coverage": 0.2,
+      "f1": null,
+      "tags": []
+    },
+    {
+      "id": "q51",
+      "type": "unanswerable",
+      "question": "Who is the CEO of Mehran Parcel?",
+      "gold_ids": [],
+      "top_docs": [
+        "a01",
+        "a39",
+        "a02",
+        "a07",
+        "a10"
+      ],
+      "recall_at_5": null,
+      "mrr": null,
+      "answer": "You can book a parcel in the Mehran Parcel app or on the website.",
+      "cited": "a01",
+      "refused": false,
+      "coverage": 0.667,
+      "f1": null,
+      "tags": [
+        "answered_unanswerable"
+      ]
+    },
+    {
+      "id": "q52",
+      "type": "unanswerable",
+      "question": "Can I track a parcel using my CNIC number?",
+      "gold_ids": [],
+      "top_docs": [
+        "a07",
+        "a01",
+        "a40",
+        "a36",
+        "a22"
+      ],
+      "recall_at_5": null,
+      "mrr": null,
+      "answer": "Every parcel has a tracking number that starts with MPC followed by 10 digits.",
+      "cited": "a07",
+      "refused": false,
+      "coverage": 0.6,
+      "f1": null,
+      "tags": [
+        "answered_unanswerable"
+      ]
+    },
+    {
+      "id": "q53",
+      "type": "unanswerable",
+      "question": "Do you have a branch in Quetta?",
+      "gold_ids": [],
+      "top_docs": [
+        "a21",
+        "a36",
+        "a20",
+        "a02",
+        "a38"
+      ],
+      "recall_at_5": null,
+      "mrr": null,
+      "answer": "The Larkana branch is open Monday to Friday from 10 AM to 6 PM.",
+      "cited": "a21",
+      "refused": false,
+      "coverage": 0.5,
+      "f1": null,
+      "tags": [
+        "answered_unanswerable"
+      ]
+    },
+    {
+      "id": "q54",
+      "type": "trap",
+      "question": "How long does a parcel from Sukkur to Hyderabad take?",
+      "gold_ids": [
+        "a04"
+      ],
+      "top_docs": [
+        "a04",
+        "a24",
+        "a03",
+        "a22",
+        "a20"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Parcels booked in Sukkur for delivery in Hyderabad usually arrive in 3 working days.",
+      "cited": "a04",
+      "refused": false,
+      "coverage": 0.6,
+      "f1": 0.353,
+      "tags": []
+    },
+    {
+      "id": "q55",
+      "type": "trap",
+      "question": "How long does a parcel from Sukkur to Karachi take?",
+      "gold_ids": [
+        "a03"
+      ],
+      "top_docs": [
+        "a03",
+        "a24",
+        "a05",
+        "a04",
+        "a22"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Parcels booked in Sukkur for delivery in Karachi usually arrive in 2 working days.",
+      "cited": "a03",
+      "refused": false,
+      "coverage": 0.6,
+      "f1": 0.353,
+      "tags": []
+    },
+    {
+      "id": "q56",
+      "type": "trap",
+      "question": "What is the COD charge for a fragile parcel?",
+      "gold_ids": [
+        "a11"
+      ],
+      "top_docs": [
+        "a11",
+        "a10",
+        "a17",
+        "a28",
+        "a16"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "The charge is the same for any COD amount up to the COD limit.",
+      "cited": "a11",
+      "refused": false,
+      "coverage": 1.0,
+      "f1": 0.0,
+      "tags": [
+        "weak_answer"
+      ]
+    },
+    {
+      "id": "q57",
+      "type": "trap",
+      "question": "Is the Larkana branch open on Saturday?",
+      "gold_ids": [
+        "a21"
+      ],
+      "top_docs": [
+        "a21",
+        "a20",
+        "a28",
+        "a26",
+        "a36"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "It is closed on Saturday and Sunday.",
+      "cited": "a21",
+      "refused": false,
+      "coverage": 0.75,
+      "f1": 0.833,
+      "tags": []
+    },
+    {
+      "id": "q58",
+      "type": "trap",
+      "question": "What time does the Sukkur branch close on Saturday?",
+      "gold_ids": [
+        "a20"
+      ],
+      "top_docs": [
+        "a20",
+        "a21",
+        "a07",
+        "a03",
+        "a02"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "The Sukkur branch is open Monday to Friday from 9 AM to 7 PM, and on Saturday from 9 AM to 2 PM.",
+      "cited": "a20",
+      "refused": false,
+      "coverage": 0.6,
+      "f1": 0.483,
+      "tags": []
+    },
+    {
+      "id": "q59",
+      "type": "trap",
+      "question": "How many days do I have to return a marketplace order?",
+      "gold_ids": [
+        "a31"
+      ],
+      "top_docs": [
+        "a31",
+        "a30",
+        "a23",
+        "a12",
+        "a17"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Orders placed through partner marketplaces can be returned within 14 days of delivery.",
+      "cited": "a31",
+      "refused": false,
+      "coverage": 1.0,
+      "f1": 0.556,
+      "tags": []
+    },
+    {
+      "id": "q60",
+      "type": "trap",
+      "question": "As a seller, how long after delivery can I ask for a return?",
+      "gold_ids": [
+        "a30"
+      ],
+      "top_docs": [
+        "a30",
+        "a24",
+        "a23",
+        "a25",
+        "a31"
+      ],
+      "recall_at_5": 1.0,
+      "mrr": 1.0,
+      "answer": "Sellers can ask us to return a parcel from the receiver within 7 days of delivery.",
+      "cited": "a30",
+      "refused": false,
+      "coverage": 0.8,
+      "f1": 0.526,
+      "tags": []
+    }
+  ]
+}
