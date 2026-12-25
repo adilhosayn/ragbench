@@ -57,24 +57,23 @@ ragbench compare runs/fixed-bm25.json runs/paragraph-hybrid.json
 
 ## Results on the bundled data
 
-These come from `baseline.json` (paragraph chunks, hybrid retrieval), run on 22 Dec 2026. They're numbers on 60 questions I wrote for a corpus I wrote, so they say how the setups compare here and nothing about real traffic.
+These come from `baseline.json` (paragraph chunks, hybrid retrieval), run on 22 Dec 2026. There is no LLM yet, the answerer only copies sentences, and the parcel help centre is fake. They're numbers on 60 questions I wrote for a corpus I wrote, so they say how the setups compare here and nothing about real traffic.
 
 | metric | value |
 |---|---|
 | recall@5 | 95.2% |
-| MRR | 0.910 |
-| answer token F1 | 0.330 |
-| false refusals | 9 of 52 answerable |
-| refusal accuracy | 62.5% (5 of 8) |
+| MRR | 0.91 |
+| answer token F1 | 0.33 |
+| refusal accuracy | 62.5% |
 
-All nine configs land on the same recall@5. MRR moves between 0.901 and 0.920.
+All nine configs land on the same recall@5. MRR only moves a little.
 
 ## What's weak
 
 - Retrieval is close to saturated on this corpus, so the sweep can't tell the setups apart. The corpus is too small and too clean. That's the first thing I'd fix: more articles, messier wording, questions written by someone other than me.
-- The traps are too easy. None of the seven trap questions pulled the wrong twin to the top. The one distractor win was on a two part question.
-- The answerer is the real weak point. Two part questions mostly get refused (6 of the 9 false refusals are multi doc questions) because one sentence can't cover both parts. Three questions it should refuse get answered, because common words in the question, like the company name or "tracking number", match ordinary sentences well enough to pass the threshold.
-- Answer F1 is low partly by design. A full sentence is scored against a short reference, so a correct answer can still score 0.4. I don't gate on it for that reason.
+- The traps are too easy. None of the trap questions pulled the wrong twin to the top. The one distractor win was on a two part question.
+- The answerer is the real weak point. Two part questions mostly get refused (they make up most of the false refusals) because one sentence can't cover both parts. Some questions it should refuse get answered, because common words in the question, like the company name or "tracking number", match ordinary sentences well enough to pass the threshold.
+- Answer F1 is low partly by design. A full sentence is scored against a short reference, so a correct answer can still score low. I don't gate on it for that reason.
 - Token F1 can't match "two" to "2". There's an xfail test that shows this.
 - Article level recall only. A chunk can be from the right article and still not hold the answer.
 
