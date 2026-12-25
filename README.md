@@ -17,17 +17,28 @@ Python 3.10 or newer. No dependencies apart from pytest for the tests.
 ```
 git clone <this repo>
 cd ragbench
-python -m ragbench.demo
-```
-
-The demo answers five sample questions, runs all nine chunker and retriever combinations and writes `reports/demo.html`.
-
-For the CLI and tests:
-
-```
 pip install -e ".[test]"
-pytest -q
-ragbench run --html
+```
+
+Then run the demo, the HTML report and the tests:
+
+```
+python -m ragbench.demo
+python -m ragbench run --html
+python -m pytest -q
+```
+
+The report is written in the `reports` folder. `--html` takes no filename. With the default setup the file is `reports/paragraph-hybrid.html`. Open it in a browser to see every question and its failure tags. On Windows:
+
+```powershell
+start reports\paragraph-hybrid.html
+```
+
+The demo answers five sample questions, runs all nine chunker and retriever combinations and writes its own report to `reports/demo.html`.
+
+Other commands:
+
+```
 ragbench sweep
 ragbench check runs/paragraph-hybrid.json
 ragbench compare runs/fixed-bm25.json runs/paragraph-hybrid.json
