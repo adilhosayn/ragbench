@@ -2,6 +2,8 @@
 
 A small offline lab for testing RAG retrieval setups against a fixed set of labelled questions. It runs on a laptop with plain Python, no API keys, no model downloads and no network.
 
+Open index.html in a browser for a plain visual summary of what ragbench measures, the last run numbers, and its limits.
+
 ## Why I made it
 
 Most RAG demos I see show one nice answer and stop there. I wanted something that tells me, for a whole question set, where retrieval misses, where the answer step goes wrong and whether a change made things worse. I also wanted a check that can fail a build, the same way a unit test does.
