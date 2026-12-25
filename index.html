@@ -18,7 +18,7 @@ table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px so
 
 <div class="grid">
 <div class="card"><div class="num">60</div><div class="label">labelled questions</div></div>
-<div class="card"><div class="num">24</div><div class="label">help centre articles in a made up parcel company</div></div>
+<div class="card"><div class="num">40</div><div class="label">help centre articles in a made up parcel company</div></div>
 <div class="card"><div class="num">9</div><div class="label">setups compared, three ways to chunk times three ways to search</div></div>
 <div class="card"><div class="num">0</div><div class="label">API keys needed to run it</div></div>
 </div>
@@ -28,7 +28,7 @@ table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px so
 <div class="card"><div class="num">95.2%</div><div class="label">Recall at 5. The right article was almost always in the top five results.</div><div class="bar"><div class="fill" style="width:95.2%"></div></div></div>
 <div class="card"><div class="num">62.5%</div><div class="label">Refusal accuracy. On questions the help centre cannot answer, it still answered too often.</div><div class="bar"><div class="fill warn" style="width:62.5%"></div></div></div>
 <div class="card"><div class="num">0.91</div><div class="label">MRR. The right article usually ranked first or second.</div></div>
-<div class="card"><div class="num">0.33</div><div class="label">Citation F1. The copied sentence often came from a nearby chunk, not the exact source.</div></div>
+<div class="card"><div class="num">0.33</div><div class="label">Answer token F1. How much the words in the copied sentence overlap with the words in the answer key.</div></div>
 </div>
 <p class="note">The honest story: finding the right article works. Knowing when to stay silent does not work yet. That gap is the next fix, a stricter refusal rule, then an LLM answerer measured on the same sixty questions.</p>
 </section>
@@ -36,7 +36,7 @@ table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px so
 <section><h2>How one question is marked</h2>
 <ol>
 <li>A question arrives, for example how to book a parcel from a phone.</li>
-<li>BM25, TFIDF or hybrid search ranks chunks from the 24 articles.</li>
+<li>BM25, TFIDF or hybrid search ranks chunks from the 40 articles.</li>
 <li>The simple answerer copies the best matching sentence and cites its article. There is no LLM in it yet.</li>
 <li>ragbench compares that against the answer key and tags any failure.</li>
 </ol>
