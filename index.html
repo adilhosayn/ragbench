@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ragbench: does the support bot find the right article?</title>
+<style>
+:root{color-scheme:light dark}body{font-family:system-ui,sans-serif;margin:0;line-height:1.55;background:#0f1419;color:#e8eef4}
+main{max-width:880px;margin:auto;padding:40px 22px 64px}h1{font-size:2.1rem;line-height:1.15;margin:.2em 0}
+.lead{font-size:1.15rem;color:#b9c7d4}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:28px 0}
+.card{background:#18222c;border:1px solid #2a3947;border-radius:14px;padding:18px}.num{font-size:2rem;font-weight:750}
+.label{color:#9fb2c3}.bar{height:10px;background:#263646;border-radius:99px;overflow:hidden;margin-top:12px}.fill{height:100%;background:#4cc38a}
+.fill.warn{background:#e5a13d}section{margin-top:34px}code{background:#18222c;padding:2px 7px;border-radius:6px}
+pre{background:#18222c;border:1px solid #2a3947;border-radius:12px;padding:16px;overflow:auto}
+table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid #2a3947;text-align:left}
+.note{border-left:4px solid #e5a13d;padding:4px 16px;color:#d8e2ec}
+</style></head><body><main>
+<p class="label">ragbench, a small RAG evaluation tool</p>
+<h1>Does the support bot find the right article, and does it know when to stay silent?</h1>
+<p class="lead">Think of ragbench as the teacher marking an exam. The support system is the student. Sixty questions come with an answer key, so every run shows exactly which questions passed, which failed, and why.</p>
+
+<div class="grid">
+<div class="card"><div class="num">60</div><div class="label">labelled questions</div></div>
+<div class="card"><div class="num">24</div><div class="label">help centre articles in a made up parcel company</div></div>
+<div class="card"><div class="num">9</div><div class="label">setups compared, three ways to chunk times three ways to search</div></div>
+<div class="card"><div class="num">0</div><div class="label">API keys needed to run it</div></div>
+</div>
+
+<section><h2>What the last run showed</h2>
+<div class="grid">
+<div class="card"><div class="num">95.2%</div><div class="label">Recall at 5. The right article was almost always in the top five results.</div><div class="bar"><div class="fill" style="width:95.2%"></div></div></div>
+<div class="card"><div class="num">62.5%</div><div class="label">Refusal accuracy. On questions the help centre cannot answer, it still answered too often.</div><div class="bar"><div class="fill warn" style="width:62.5%"></div></div></div>
+<div class="card"><div class="num">0.91</div><div class="label">MRR. The right article usually ranked first or second.</div></div>
+<div class="card"><div class="num">0.33</div><div class="label">Citation F1. The copied sentence often came from a nearby chunk, not the exact source.</div></div>
+</div>
+<p class="note">The honest story: finding the right article works. Knowing when to stay silent does not work yet. That gap is the next fix, a stricter refusal rule, then an LLM answerer measured on the same sixty questions.</p>
+</section>
+
+<section><h2>How one question is marked</h2>
+<ol>
+<li>A question arrives, for example how to book a parcel from a phone.</li>
+<li>BM25, TFIDF or hybrid search ranks chunks from the 24 articles.</li>
+<li>The simple answerer copies the best matching sentence and cites its article. There is no LLM in it yet.</li>
+<li>ragbench compares that against the answer key and tags any failure.</li>
+</ol>
+<table><tr><th>Failure tag</th><th>What it means in plain words</th></tr>
+<tr><td>retrieval_miss</td><td>The right article never made the top results.</td></tr>
+<tr><td>false_refusal</td><td>It said it did not know, even though the answer was there.</td></tr>
+<tr><td>answered_unanswerable</td><td>It answered a question the help centre cannot answer.</td></tr>
+<tr><td>wrong_citation</td><td>The answer pointed at the wrong article.</td></tr>
+<tr><td>weak_answer</td><td>The right area, but the copied sentence missed the point.</td></tr>
+</table></section>
+
+<section><h2>Run it</h2>
+<pre>python -m ragbench.demo
+python -m ragbench run --html
+python -m pytest -q</pre>
+<p>The HTML report lands in the reports folder. Open the newest report file in your browser to see every question and its failure tag.</p>
+</section>
+
+<section><h2>Limits, stated plainly</h2>
+<ul>
+<li>No LLM yet. The answerer copies sentences, on purpose, so retrieval can be measured first.</li>
+<li>The parcel company and its help centre are made up. Small and fake proves the method, not production scale.</li>
+<li>Refusal is the weak part at 62.5 percent. It is measured, not hidden.</li>
+</ul>
+<p>Built by Adil Hussain. The point is simple: a support bot looks fine until you measure it. This measures it.</p>
+</section>
+</main></body></html>
